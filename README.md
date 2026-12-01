@@ -30,7 +30,7 @@
 前置：已安装 Docker Desktop，Node.js 18+。
 
 ```bash
-git clone https://github.com/<your-name>/offerflow.git
+git clone https://github.com/WestWind918/offerflow.git
 cd offerflow
 
 # 1. 复制环境变量模板并填写
