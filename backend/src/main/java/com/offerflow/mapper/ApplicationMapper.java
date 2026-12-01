@@ -1,0 +1,7 @@
+package com.offerflow.mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.offerflow.entity.Application;
+
+public interface ApplicationMapper extends BaseMapper<Application> {
+}
